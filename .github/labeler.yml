@@ -1,15 +1,34 @@
 QA Needed:
-  - action.yml
-  - entrypoint.sh
+- changed-files:
+  - any-glob-to-any-file:
+    - action.yml
+    - 'src/**'
+    - 'dist/**'
+
 Waiting for code review:
-  - action.yml
-  - entrypoint.sh
+- changed-files:
+  - any-glob-to-any-file:
+    - action.yml
+    - 'src/**'
+    - 'dist/**'
+
 Waiting for CI to pass:
-  - action.yml
-  - entrypoint.sh
+- changed-files:
+  - any-glob-to-any-file:
+    - action.yml
+    - 'src/**'
+    - 'dist/**'
+
 Waiting for Code Climate to pass:
-  - action.yml
-  - entrypoint.sh
+- changed-files:
+  - any-glob-to-any-file:
+    - action.yml
+    - 'src/**'
+    - 'dist/**'
+
 Waiting for Code Coverage to pass:
-  - action.yml
-  - entrypoint.sh
+- changed-files:
+  - any-glob-to-any-file:
+    - action.yml
+    - 'src/**'
+    - 'dist/**'
