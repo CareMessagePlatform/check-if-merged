@@ -14,6 +14,10 @@ inputs:
     description: default token to use
     required: true
     default: ${{ github.token }}
+  lookback_days:
+    description: 'On a push to destination_branch: how many days back to look for failed runs of this workflow to re-run'
+    required: false
+    default: '7'
 runs:
   using: 'node16'
   main: 'dist/index.js'
