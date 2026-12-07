@@ -1,6 +1,6 @@
 {
   "name": "check_if_merged",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "description": "Check if merged github action",
   "main": "index.js",
   "repository": "git@github.com:CareMessagePlatform/check-if-merged.git",

@@ -5,5 +5,6 @@
 
 module.exports = {
   clearMocks: true,
-  resetMocks: true
+  resetMocks: true,
+  setupFilesAfterEnv: ['./jest.setup.js']
 };

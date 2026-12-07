@@ -2,6 +2,8 @@ process.env.GITHUB_REPOSITORY = "someOwner/repository";
 process.env.INPUT_GITHUB_TOKEN = "token"
 process.env.INPUT_DESTINATION_BRANCH = "staging"
 process.env.GITHUB_SHA = "xx";
+process.env.GITHUB_EVENT_NAME = "push";
+process.env.GITHUB_REF = "refs/heads/feature";
 
 const run = require("./run");
 const nock = require("nock");
