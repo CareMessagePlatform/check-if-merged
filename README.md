@@ -65,7 +65,7 @@ Pushes to other branches behave exactly as in v2.
 
 - Install: `yarn install`
 - Test: `yarn test`
-- Build: `NODE_OPTIONS=--openssl-legacy-provider yarn build` (ncc 0.33 needs the legacy OpenSSL provider on Node 17+)
+- Build: `yarn build`
 
 Changes only take effect after you rebuild the distribution: run the build, commit the `dist/` files and tag them properly (for example move or create the `v3` tag).
 
