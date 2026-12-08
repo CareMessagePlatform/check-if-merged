@@ -71,11 +71,7 @@ async function rerunMergedChecks(octokit, destination) {
 
       core.notice(`${label} is merged to ${destination}, re-running its failed check`, { title: "Re-run" });
       // https://docs.github.com/en/rest/actions/workflow-runs#re-run-failed-jobs-from-a-workflow-run
-      await octokit.request('POST /repos/{owner}/{repo}/actions/runs/{run_id}/rerun-failed-jobs', {
-        owner,
-        repo,
-        run_id: failedRun.id,
-      });
+      await octokit.rest.actions.reRunWorkflowFailedJobs({ owner, repo, run_id: failedRun.id });
       rerunCount++;
     }
     catch (err) {
