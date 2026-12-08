@@ -17,6 +17,6 @@
   "devDependencies": {
     "@vercel/ncc": "0.45.0",
     "jest": "^30",
-    "undici": "^5.29.0"
+    "undici": "^6.29.1"
   }
 }
