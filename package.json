@@ -7,8 +7,8 @@
   "author": "Marco Carvalho <marco.carvalho.swasthya@gmail.com>",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^1.9.1",
-    "@actions/github": "^5.0.0"
+    "@actions/core": "2.0.3",
+    "@actions/github": "7.0.0"
   },
   "scripts": {
     "build": "ncc build src/index.js -o dist --source-map --license licenses.txt",
@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@vercel/ncc": "0.45.0",
-    "jest": "^27.4.7",
-    "nock": "^13.2.2"
+    "jest": "^30",
+    "undici": "^5.29.0"
   }
 }
