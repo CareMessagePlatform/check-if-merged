@@ -3,7 +3,7 @@ jobs:
   prepare:
     working_directory: ~/repo
     docker:
-      - image: cimg/node:20.18
+      - image: cimg/node:26.14
     steps:
       - checkout
 
@@ -21,7 +21,7 @@ jobs:
   setup_and_test:
     working_directory: ~/repo
     docker:
-      - image: cimg/node:20.18
+      - image: cimg/node:26.14
         environment:
           COVERAGE: true
     steps:

@@ -15,7 +15,7 @@
     "test": "jest"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.33.1",
+    "@vercel/ncc": "0.45.0",
     "jest": "^27.4.7",
     "nock": "^13.2.2"
   }
